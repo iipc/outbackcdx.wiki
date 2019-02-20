@@ -50,7 +50,7 @@ OutbackCDX ~could grow~ [has grown](https://github.com/nla/outbackcdx/commit/53c
 
 ### Handling the `all` access point
 
-If we go with a tagging index how do we handle the all access point?
+If we go with a tagging index how do we handle the `all` (all public collections) access point?
 
 1. Add a `public` (or `private`) tag and reindex all records when a collection is toggled between private and public.
 2. Wayback generates a very large `tag:coll1|coll2|...` filter for all public collections.
