@@ -57,7 +57,7 @@ If we go with a tagging index how do we handle the all access point?
 3. Add an API to OutbackCDX for registering named access points with a given set of regex filters.
 4. Plugin (see below)
 
-### Plugin API
+### Plugin
 
 Something like:
 
