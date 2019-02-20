@@ -59,7 +59,7 @@ If we go with a tagging index how do we handle the `all` (all public collections
 
 ### Plugin
 
-Something like:
+OutbackCDX could grow a plugin API that looks something like:
 
 ```java
 class ArchiveItPlugin implements FilterPlugin {
