@@ -54,8 +54,16 @@ If we go with a tagging index how do we handle the `all` (all public collections
 
 1. Add a `public` (or `private`) tag and reindex all records when a collection is toggled between private and public.
 2. Wayback generates a very large `tag:coll1|coll2|...` filter for all private or public collection ids.
-3. Add an API to OutbackCDX for registering named access points with a given set of regex filters.
+3. Add an API to OutbackCDX for registering named access points with a given set of tags (or regex filters?).
 4. Plugin (see below)
+
+Time to compile a large id regex:
+
+number of ids | time
+--------------|-----
+10,000        | ~1ms
+100,000       | ~10ms
+1,000,000     | ~100ms
 
 ### Plugin
 
