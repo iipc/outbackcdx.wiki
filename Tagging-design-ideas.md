@@ -46,7 +46,7 @@ Will also depend on the following.
 
 OutbackCDX ~could grow~ [has grown](https://github.com/nla/outbackcdx/commit/53cd0c8d907980d2fda986f937752b5c9899446b) a query-string argument filter that would accept one (or more?†) key/value pair(s) to run the query results through on the way out. This could include the current mechanism of filtering on the WARC name `filter=filename:ARCHIVEIT-(coll1|coll2|...)-.*`, or, to go with the previous, `filter=tag.coll:coll1` or `filter=tag.org:org1`.
 
-† The current implementation is a single filter. It can and should be fixed to accept multiple.
+† The current implementation is a single filter. It can and should be fixed to accept multiple. - Alex
 
 ### Plugin API
 
