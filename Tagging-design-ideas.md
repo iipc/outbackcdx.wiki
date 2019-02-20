@@ -52,7 +52,7 @@ OutbackCDX ~could grow~ [has grown](https://github.com/nla/outbackcdx/commit/53c
 
 If we go with a tagging index how do we handle the `all` (all public collections) access point?
 
-1. Add a `public` (or `private`) tag and reindex all records when a collection is toggled between private and public.
+1. Add a `public` (or `private`) tag and reindex when a collection is toggled between private and public.
 2. Wayback generates a very large `tag:coll1|coll2|...` filter for all private or public collection ids (costs ~1ms for 10k ids, ~10ms for 100k, ~100ms for 100m). 
 3. Add an API to OutbackCDX for registering named access points with a given set of tags (or regex filters?).
 4. Plugin (see below)
