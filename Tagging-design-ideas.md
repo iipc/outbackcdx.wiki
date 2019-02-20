@@ -26,8 +26,8 @@
 2. ~Triplicate data: one index with all data; one index per collection; one index per organization~ Unlikely, as RocksDB given a) the number of files involved, and b) how much RocksDB keeps in memory for each index.
 3. Implement a tagging index
 4. Continue filtering on filename
-  * Filter as now: fetch all records and filter in wayback
-  * Implement a `filter` QS arg (e.g `/cdx?url=....&filter=filename:ARCHIVEIT-collID`)
+    * Filter as now: fetch all records and filter in wayback
+    * Implement a `filter` QS arg (e.g `/cdx?url=....&filter=filename:ARCHIVEIT-collID`)
 5. Plugin that can talk to Postgres
 
 ### Tagging index
