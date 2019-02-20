@@ -48,6 +48,15 @@ OutbackCDX ~could grow~ [has grown](https://github.com/nla/outbackcdx/commit/53c
 
 † The current implementation is a single filter. It can and should be fixed to accept multiple. - Alex
 
+### Handling the `all` access point
+
+If we go with a tagging index how do we handle the all access point?
+
+1. Add a `public` (or `private`) tag and reindex all records when a collection is toggled between private and public.
+2. Wayback generate's a giant `tag:coll1|coll2|...` filter for all public collections.
+3. Add an API to OutbackCDX for registering named access points with a given set of regex filters.
+4. Plugin (see below)
+
 ### Plugin API
 
 Something like:
